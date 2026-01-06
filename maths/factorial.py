@@ -51,6 +51,10 @@ def factorial_recursive(n: int) -> int:
     Traceback (most recent call last):
         ...
     ValueError: factorial() not defined for negative values
+    >>> factorial_recursive(0)
+    1
+    >>> factorial_recursive(1)
+    1
     """
     if not isinstance(n, int):
         raise ValueError("factorial() only accepts integral values")
